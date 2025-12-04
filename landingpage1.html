@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page 1</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+      }
+      #main {
+        display: flex;
+        height: 100%;
+        width: 100%;
+      }
+      #left {
+        position: relative;
+        width: 40%;
+        height: 100%;
+      }
+      #lnav {
+        display: flex;
+        width: 100%;
+        padding: 20px 30px;
+        justify-content: space-between;
+      }
+      #lnavr {
+        display: flex;
+        align-items: center;
+      }
+      #lnavr a {
+        margin-right: 20px;
+        text-decoration: none;
+        color: black;
+        font-weight: 500;
+        font-size: 15px;
+      }
+      #left #textcenter {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+      #textcenter h1 {
+        font-size: 80px;
+        font-weight: 500;
+      }
+      #textcenter p {
+        font-size: 14px;
+        line-height: 20px;
+        opacity: 0.7;
+        margin-top: 20px;
+        margin-bottom: 20px;
+      }
+      #textcenter a {
+        text-decoration: none;
+        color: black;
+        border-bottom: 1px solid #000;
+        padding-bottom: 5px;
+        font-size: 15px;
+        font-weight: 600;
+      }
+      #lnavr a {
+        opacity: 0.5;
+      }
+      #lnavr a:hover {
+        opacity: 1;
+        border-bottom: solid 1px grey;
+        padding-bottom: 5px;
+        font-weight: 500;
+      }
+      #right {
+        height: 100%;
+        width: 60%;
+      }
+      #rtop {
+        display: flex;
+        width: 100%;
+        height: 50%;
+      }
+      #rbottom {
+        width: 100%;
+        height: 50%;
+        background-image: url(https://images.unsplash.com/photo-1498480086004-2400bd8c3663?auto=format&fit=crop&q=60&w=500&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE5fHx8ZW58MHx8fHx8);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+      }
+      #rtopleft {
+        position: relative;
+        width: 55%;
+        height: 100%;
+        background-image: url(https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&q=60&w=500&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGNhY3R1c3xlbnwwfHwwfHx8MA%3D%3D);
+        background-size: cover;
+        background-position: center;
+      }
+      #rtopleft h1 {
+        color: white;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        font-size: 40px;
+      }
+      #rtopright {
+        width: 45%;
+        height: 100%;
+        background-image: url(https://images.unsplash.com/photo-1557800636-894a64c1696f?auto=format&fit=crop&q=60&w=500&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8b3JhbmdlfGVufDB8fDB8fHww);
+        background-size: cover;
+        background-position: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="main">
+      <div id="left">
+        <nav id="lnav">
+          <i class="backicon ri-arrow-left-line"></i>
+          <div id="lnavr">
+            <a href="#">About</a>
+            <a href="#">Work</a>
+            <i class="ri-twitter-x-fill"></i>
+          </div>
+        </nav>
+        <div id="textcenter">
+          <h1>Hello,</h1>
+          <p>
+            Oh. You need a little dummy text<br />
+            for your mockup? How quaint.
+          </p>
+          <a href="#">Read</a>
+        </div>
+      </div>
+      <div id="right">
+        <div id="rtop">
+          <div id="rtopleft">
+            <h1>DESIG<br>NERD</h1>
+          </div>
+          <div id="rtopright"></div>
+        </div>
+        <div id="rbottom"></div>
+      </div>
+    </div>
+  </body>
+</html>

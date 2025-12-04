@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CocaCola Landing Page 3</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: #fff;
+            font-family: gilroy;
+        }
+        html,body {
+            width: 100%;
+            height: 100%;
+        }
+        #main {
+            width: 100%;
+            height: 100%;
+            background-color: #000;
+        }
+        #nav {
+            width: 100%;
+            height: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 50px;
+        }
+        #nav-prt2 {
+            width: 67%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        #nav h1 {
+            font-size: 20px;
+            text-transform: capitalize;
+            display: flex;
+            align-items: center;
+        }
+        #nav i {
+            font-size: 20px;
+            margin-right: 5px;
+        }
+        #nav h5 {
+            font-size: 15px;
+            font-weight: 900;
+            text-transform: capitalize;
+        }
+        #nav img {
+            height: 30px;
+        }
+        #line {
+            width: 80px;
+            height: 2px;
+            background-color: red;
+        }
+        #content {
+            display: flex;
+            height: calc(100% - 140px);
+            width: 100%;
+            justify-content: space-between;
+            position: relative;
+        }
+        #left {
+            width: 38%;
+            height: 100%;
+            padding: 80px 100px;
+        }
+        #left h1 {
+            font-size: 40px;
+            line-height: 45px;
+            font-weight: 700;
+            margin-bottom: 45px;
+        }
+        #left h1 span {
+            color: red;
+            font-weight: 500;
+        }
+        #left p {
+            margin-bottom: 45px;
+            font-size: 12px;
+            width: 70%;
+            line-height: 20px;
+        }
+        #right {
+            width: 36%;
+            height: 100%;
+            padding: 200px 80px;
+        }
+        #center {
+            width: 26%;
+            height: 100%;
+            margin-left: 50px;
+            padding-top: 28px;
+        }
+        #left button {
+            background-color: red;
+            color: #fff;
+            border-radius: 50px;
+            padding: 10px 30px;
+            font-size: 14px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            outline-color: #000;
+        }
+        #left button i {
+            margin-right: 8px;
+        }
+        #center-bg {
+            background-color: blue;
+            width: 100%;
+            height: 88%;
+            border-top-right-radius: 1000px;
+            border-top-left-radius: 1000px;
+            background-image: url(https://c0.wallpaperflare.com/preview/85/135/782/coca-cola-led-signage.jpg);
+            background-size: 450%;
+            background-position: 30% 40%;
+            filter: blur(3px);
+        }
+        #content>img {
+            height: 100%;
+            position: absolute;
+            left: 50%;
+            transform: translate(-43%,0);
+        }
+        #right-elems {
+            width: 330px;
+        }
+        #elem1 {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 50px;
+            border-bottom: 1px solid #fff;
+            opacity: 0.7;
+        }
+        #elem1 h1 {
+            font-size: 19px;
+            font-weight: 600;
+        }
+        #elem1 i {
+            font-size: 20px;
+        }
+        #elem2 h1 {
+            font-size: 19px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            padding-top: 12px;
+        }
+        #elem2 p {
+            font-size: 12px;
+            width: 80%;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div id="nav">
+            <h1><i class="ri-menu-2-line"></i>menu</h1>
+            <div id="nav-prt2">
+                <h5>Drinks</h5>
+                <h5>Components</h5>
+                <h5>Buy Franchise</h5>
+                <div id="line"></div>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/512px-Coca-Cola_logo.svg.png?20230911234338" alt="">
+                <div id="line"></div>
+                <h5>Stores</h5>
+                <h5>Contact</h5>
+                <h5>Our Story</h5>
+            </div>
+            <i class="ri-search-line"></i>
+        </div>
+        <div id="content">
+            <div id="left">
+                <h1>Your favourite <span>coke</span> just got reinvented.</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iste est deserunt fugiat nam modi corrupti esse, non at quasi, odit placeat? Doloremque, accusamus.</p>
+                <button><i class="ri-shopping-bag-3-line"></i>Taste Now</button>
+            </div>
+            <div id="center">
+                <div id="center-bg"></div>
+            </div>
+            <div id="right">
+                <div id="right-elems">
+                    <div id="elem1">
+                        <h1>Descriptions</h1>
+                        <i class="ri-add-line"></i>
+                    </div>
+                    <div id="elem1">
+                        <h1>Nutrients</h1>
+                        <i class="ri-add-line"></i>
+                    </div>
+                    <div id="elem2">
+                        <h1>Ingredients</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla eveniet ut perspiciatis doloremque itaque omnis natus nobis beatae quaerat? Corrupti!</p>
+                    </div>
+                </div>
+            </div>
+            <img src="coke-bottle.png" alt="">
+        </div>
+    </div>
+</body>
+</html>

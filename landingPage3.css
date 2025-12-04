@@ -1,0 +1,91 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html, body {
+    width: 100%;
+    height: 100%;
+}
+.main {
+    width: 100%;
+    height: 100%;
+    background-color: #fff;
+}
+nav {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 40px;
+    font-size: 20px;
+    padding: 0 20px;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+}
+nav i {
+    padding:  8px;
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+}
+.main .heading {
+    width: 100%;
+    padding: 20px 80px;
+}
+.main .heading h2 {
+    line-height: 85px;
+    font-size: 80px;
+    font-weight: 500;
+}
+.main .heading .para {
+    height: 200px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+.main .heading .para p {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 500;
+}
+.main .heading .para .right {
+    width: 25%;
+    padding: 20px;
+}
+.main .heading .para .right .line {
+    padding: 20px 0;
+    border-top: 2px solid #000;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.main .heading .para .right .line a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    font-size: 18px;
+    transition: all 0.2s linear;
+}
+.main .heading .para .right .line i {
+    font-size: 20px;
+    font-weight: 500;
+    opacity: 0;
+    transition: all 0.4s linear;
+}
+.main .heading .para .right .line:hover i {
+    opacity: 1;
+}
+.main .heading .para .right .line:hover a {
+    padding-left: 12px;
+}
+.main .image {
+    height: 40%;
+    width: 100%;
+    background-image: url("https://images.unsplash.com/photo-1524087460115-e21f419c9e1e?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-position: 0 18%;
+}
